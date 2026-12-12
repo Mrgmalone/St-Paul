@@ -828,3 +828,7 @@ without a model keeps its built-in look. Waiting on his first files (swordsman f
 **Still open from earlier**
 - A fixed soldier cap: waiting on a number from Gerald.
 - Breaks stay 20 to 30 seconds (Gerald approved).
+
+## Brand (Gerald's rule)
+His full logo and SD monogram (brand/, see-through PNG originals) go with the game everywhere: front page, top bar,
+menu, Help, end screen, Master Guide cover and pages, home-screen icon. Keep them in every later change.

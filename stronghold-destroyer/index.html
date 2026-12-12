@@ -4,6 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <title>Stronghold Destroyer</title>
+<link rel="icon" type="image/png" href="brand/favicon.png">
+<link rel="apple-touch-icon" href="brand/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Stronghold Destroyer">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/game.css">
@@ -14,6 +17,7 @@
   <button id="btnPause" title="Pause the game to plan and place your castle (P)">&#10074;&#10074;<span class="lbl"> Pause</span></button>
   <div id="status"><b>Choose your faction to begin</b></div>
   <div id="title">STRONGHOLD DESTROYER</div>
+  <img id="brandMark" src="brand/monogram-192.png" alt="Stronghold Destroyer">
 </div>
 <div id="main">
 <div id="view">
@@ -25,6 +29,7 @@
   <div id="leftNote" hidden><span id="leftText"></span><button class="sm" id="leftWhy">Why?</button><button class="xbtn" id="leftClose" aria-label="Close" style="position:static;flex:0 0 auto">&times;</button></div>
   <div id="banner">The war is already underway.<br>Put your civilians to work gathering food and wood, train soldiers at your keep,<br>and destroy the enemy watchtower in the northeast to stop the raids.</div>
   <div id="pick"><div class="wrap">
+    <img id="brandLogo" src="brand/logo.png" alt="Stronghold Destroyer" width="1000" height="750">
     <h1>CHOOSE YOUR FACTION</h1>
     <p class="sub">Each faction plays by its own rules. Tap one to read it, then tap Play.</p>
     <div id="diff"><span>Difficulty:</span>
@@ -65,6 +70,7 @@
   <div id="goodsPop" class="pop" hidden style="left:10px;top:8px"></div>
   <div id="storePop" class="pop" hidden style="left:10px;top:8px;min-width:230px"></div>
   <div id="menuPop" class="pop" hidden>
+    <img class="brandSmall" src="brand/monogram-192.png" alt="">
     <h3>MENU</h3>
     <button id="btnHelp">Help and controls (H)</button>
     <div class="row"><button id="btnTrees">Trees: Detailed</button><span style="font-size:14px;color:#d9c9a3">Simple runs faster on slower computers</span></div>
@@ -75,6 +81,7 @@
     <div class="row"><button id="btnSound">Sound: On</button><label class="vol">Sound volume<input type="range" id="volSound" min="0" max="100"></label></div>
   </div>
   <div id="help" class="hide"><div class="box">
+    <img class="brandHelp" src="brand/logo.png" alt="Stronghold Destroyer">
     <h3>HOW TO PLAY</h3>
     <p><b>iPad and touch:</b> tap a person to select them, then tap where they should go or what they should do: ground to move, a tree or bush or field to gather, an enemy to attack, your wall or tower to climb it. They start the job as soon as they arrive. Double-tap a person to select everyone of that kind on screen. Press and hold, then drag, to draw a selection box. Drag one finger to scroll (flick to glide); pinch to zoom. The Add button lets taps add people to your group.</p>
     <p><b>Select:</b> left-click a person, or drag a box around several. Double-click selects everyone on screen. On touch, tap or drag.</p>
@@ -114,7 +121,7 @@
     <p><b>Keys:</b> P pause &middot; S stop &middot; Esc clear &middot; H help &middot; M sound on or off.</p>
     <button id="btnHelpClose">Close</button>
   </div></div>
-  <div id="win"><div class="box"><h1 id="endTitle">VICTORY</h1><p id="endText">The enemy camp has been destroyed.</p><button id="again">Play Again</button></div></div>
+  <div id="win"><div class="box"><img class="brandEnd" src="brand/monogram.png" alt="Stronghold Destroyer"><h1 id="endTitle">VICTORY</h1><p id="endText">The enemy camp has been destroyed.</p><button id="again">Play Again</button></div></div>
 </div>
 <div id="side">
   <div id="sideHead"><span>COMMANDS</span><button id="btnHide" title="Hide or show this panel (Tab)">&#9656; Hide</button></div>

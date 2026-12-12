@@ -705,3 +705,11 @@ body.phone #catBar button:not(.on) svg,body.phone #catBar button:not(.on) canvas
 #pauseNote button{padding:4px 12px;font-size:14px;min-height:34px}
 #pauseNote #pauseTip{display:none;position:absolute;bottom:100%;left:50%;transform:translateX(-50%);margin-bottom:8px;width:max-content;max-width:min(300px,80vw);background:rgba(22,21,20,.96);border:1px solid var(--gold);border-radius:10px;padding:8px 12px;font-style:normal;font-size:15px;color:#f3ead7;text-align:center}
 #pauseNote:hover #pauseTip,#pauseNote.tip #pauseTip,#pauseNote #pauseP:focus ~ #pauseTip{display:block}
+
+/* Gerald's brand: the full logo leads the front page and Help; the SD monogram rides along in play and closes the game */
+#brandLogo{display:block;width:min(600px,92%);height:auto;margin:0 auto 8px}
+#brandMark{flex:0 0 auto;width:44px;height:44px;object-fit:contain;align-self:center}
+#top #title{display:none}
+.brandSmall{display:block;width:72px;height:72px;margin:0 auto 4px}
+.brandHelp{display:block;width:min(360px,90%);height:auto;margin:0 auto 8px}
+.brandEnd{display:block;width:min(220px,50vw,30vh);height:auto;margin:0 auto 10px}

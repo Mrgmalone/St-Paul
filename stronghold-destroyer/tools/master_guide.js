@@ -612,9 +612,11 @@ UL(['Higher-resolution art: the pictures of units and buildings here are the gam
   'All remaining stand-in art in the game is being finished.', 'The bug sweep goes on with every phase. Tell Claude Code anything that looks wrong, with where it happened.',
   `Pictures of the game screens and boxes, and of the keep, were missing from version 2. They are in this version. ${NEW}`]);
 
+add(`<figure style="width:45%"><img src="${uri(path.join(ROOT, 'brand/monogram.png'), 'image/png')}" style="border:0;background:none"></figure>`);
+
 // ================================================================ the page, the paginator, the PDF
 const cover = `<div class="page cover"><div class="fr1"></div><div class="fr2"></div><div class="cin">
-  <h1 class="ct">STRONGHOLD<br>DESTROYER</h1><div class="cs">The Master Guide and Picture Manual</div><div class="cv">Version 3</div><div class="cg">Gameplay, rules and help, all in one place</div>
+  <img class="clogo" src="${uri(path.join(ROOT, 'brand/logo.png'), 'image/png')}"><div class="cs">The Master Guide and Picture Manual</div><div class="cv">Version 3</div><div class="cg">Gameplay, rules and help, all in one place</div>
   <div class="cem">${(J.emblems || []).map(e => `<div><img src="${e.pic}"><span>${esc(e.name)}</span></div>`).join('')}</div>
   <div class="cstrip">${['spear', 'archer', 'archer.longbow', 'sword', 'knight', 'catapult', 'ballista', 'trebuchet'].map(k => `<img src="${U(k)}">`).join('')}</div>
   <img class="cscene" src="${art('cover-scene')}"><div class="cfor">Prepared for Gerald Malone<br>${DATE}</div></div></div>`;
@@ -663,7 +665,8 @@ ol.lg{margin:0 0 10px;padding-left:4px;list-style:none;columns:2;column-gap:22px
 .ct{font-size:58px;letter-spacing:2px;line-height:1.08;margin-top:22px} .cs{font-size:25px;font-style:italic;font-weight:bold;color:#e2c06a;margin-top:12px} .cv{font-size:22px;color:#fff3d6;margin-top:6px;font-weight:bold;letter-spacing:3px;border:2px solid #e2b13c;padding:3px 18px;border-radius:4px}
 .cg{font-size:17px;margin-top:10px;color:#e9d8b4} .cem{display:flex;gap:22px;margin-top:20px} .cem div{display:flex;flex-direction:column;align-items:center;font-size:13px;color:#d9c39a} .cem img{width:104px;height:120px;object-fit:contain}
 .cstrip{display:flex;gap:6px;margin-top:16px} .cstrip img{width:64px;height:64px;background:#efe6d2;border:1.5px solid #b8913f;border-radius:4px;object-fit:contain}
-.cscene{width:4.4in;margin-top:16px;border:2px solid #b8913f;border-radius:6px} .cfor{margin-top:14px;font-size:16px;line-height:1.5}`;
+.clogo{width:4.2in;height:auto} .page:not(.cover)::after{content:'';position:absolute;left:0.75in;bottom:0.33in;width:0.46in;height:0.46in;background:url(${uri(path.join(ROOT, 'brand/monogram-192.png'), 'image/png')}) center/contain no-repeat}
+.cscene{width:3.4in;margin-top:16px;border:2px solid #b8913f;border-radius:6px} .cfor{margin-top:14px;font-size:16px;line-height:1.5}`;
 const exporter = `(() => {
   const SECPIC = { read: 'i:book', s1: 'i:start', s2: 'i:book', s3: 'i:crown', s4: 'i:trophy', s5: 'i:diamond', s6: 'u:spear', s7: 'b:gtower', s8: 'b:house', s9: 'w:sword', s10: 'i:coins', s11: 'u:civ', s12: 'i:fire', s13: 'i:map', s14: 'i:raid', s15: 'i:gear', s16: 'i:book', s17: 'i:book' };
   const slug = t => t.toLowerCase().replace(/<[^>]+>/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40);
